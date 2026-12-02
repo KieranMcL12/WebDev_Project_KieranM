@@ -6,6 +6,7 @@
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
 	<title>Home - Wheels on Fire</title>
 	<link rel="stylesheet" href="./styles/main.css">
+	<script src="./js/formValidate.js"></script>
 	<style>
 		main form {
 			background-color: #222222;
@@ -109,16 +110,6 @@
 			<br><a href="index.html">Home</a> - <a href="about.html">About</a> - <a href="#">Contact</a>
 		</p>
 	</footer>
-
-	<script>
-		function validateForm() {
-			let firstName = document.forms["contactForm"]["firstName"].value;
-			if (firstName == "") {
-				alert("Name must be filled out!");
-				return false;
-			}
-		}
-	</script>
 </body>
 
 </html>
