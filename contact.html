@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Home - Wheels on Fire</title>
+	<link rel="stylesheet" href="./styles/main.css">
+	<style>
+		main form {
+			background-color: #222222;
+			text-align: center;
+			max-width: fit-content;
+			padding: 20px;
+			border-radius: 20px;
+			margin: auto;
+		}
+
+		main form input,
+		main form select,
+		main form textarea,
+		main form button {
+			display: block;
+			margin: auto;
+			width: 400px;
+			margin-bottom: 15px;
+			border-radius: 5px;
+			border: 1px solid;
+			border-color: #696969;
+			background: #323232;
+			color: white;
+			padding: 4px;
+			transition: border-color 0.2s ease;
+		}
+
+		main form select,
+		main form button {
+			margin: inherit 0;
+			width: 100%;
+		}
+
+		main form button {
+			background-color: #FBBF24;
+			font-family: 'Roboto Slab', serif;
+			font-weight: 600;
+			font-size: large;
+			border: none;
+			padding: 10px;
+			margin-bottom: 0;
+			cursor: pointer;
+			transition: background-color 0.2s ease;
+		}
+
+		main form button:hover {
+			background-color: #d39e1a;
+		}
+
+		main form input:focus,
+		main form select:focus,
+		main form textarea:focus {
+			outline: none;
+			border-color: whitesmoke;
+		}
+	</style>
+</head>
+
+<body>
+	<header>
+		<nav>
+			<ul>
+				<li class="siteLogo"><a href="index.html"><img src="./images/spinningWheel.svg" alt="Home"
+							height="30px"></a></li>
+				<li><a href="index.html">Home</a></li>
+				<li><a href="about.html">About</a></li>
+				<li class="active"><a href="contact.html">Contact</a></li>
+			</ul>
+		</nav>
+	</header>
+
+	<main>
+		<section class="siteTitle">
+			<h1>Contact</h1>
+		</section>
+
+		<section class="mainContent">
+			<form name="contactForm" id="contactForm">
+				<label for="firstName">First Name</label>
+				<input type="text" name="firstName" id="firstName" placeholder="John" required>
+				<label for="lastName">Last Name</label>
+				<input type="text" name="lastName" id="lastName" placeholder="O'Reilly" required>
+				<label for="email">Email</label>
+				<input type="email" name="email" id="email" placeholder="johnoreilly123@gmail.com" required>
+				<label for="reason">Reason</label>
+				<select name="reason" id="reason" required>
+					<option value="general">General</option>
+					<option value="feedback">Feedback</option>
+					<option value="technicalSupport">Technical Support</option>
+				</select>
+				<label for="message">Message</label>
+				<textarea name="message" id="message" placeholder="Hello..." required></textarea>
+				<button type="submit" name="submit" id="submit" onclick="validateForm()">Submit</button>
+			</form>
+		</section>
+	</main>
+
+	<footer>
+		<p>Copyright &copy; 2026 <i>Wheels on Fire</i>, John O'Reilly
+			<br>
+			<br><a href="index.html">Home</a> - <a href="about.html">About</a> - <a href="#">Contact</a>
+		</p>
+	</footer>
+
+	<script>
+		function validateForm() {
+			let firstName = document.forms["contactForm"]["firstName"].value;
+			if (firstName == "") {
+				alert("Name must be filled out!");
+				return false;
+			}
+		}
+	</script>
+</body>
+
+</html>
